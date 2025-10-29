@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(to right, #1fddff, #ff4e50);
+      font-family: Arial, sans-serif;
+    }
+    .card {
+      background: white;
+      width: 300px;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 4px solid #1fddff;
+    }
+    .card h2 {
+      margin: 15px 0 5px;
+      font-size: 22px;
+      color: #333;
+    }
+    .card p {
+      color: #777;
+      font-size: 14px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #1fddff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #ff4e50;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="https://i.pravatar.cc/150?img=3" alt="Profile Picture">
+    <h2>Ali Haider</h2>
+    <p>Frontend Developer | HTML & CSS Learner</p>
+    <a href="https://github.com/" target="_blank" class="btn">Follow Me</a>
+  </div>
+
+</body>
+</html>
